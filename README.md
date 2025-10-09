@@ -6,7 +6,7 @@ This is the very first quest for numpy
 
 - Anaconda 3
 - Numpy
-- Juoyter Notebook
+- Jupyter Notebook
 
 ## The source of the tasks
 
